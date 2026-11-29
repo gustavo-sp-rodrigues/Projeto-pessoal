@@ -16,8 +16,8 @@ function listar() {
 
 function listar_por_local(id_local) {
     var instrucaoSql = `
-        SELECT * from vw_comentario_local
-        WHERE c.fk_local = ${id_local};
+        SELECT * from vw_comentarios_local
+        WHERE fk_local = ${id_local};
     `;
     console.log("Executando a instrução SQL: \n" + instrucaoSql);
     return database.executar(instrucaoSql);

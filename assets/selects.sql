@@ -104,6 +104,7 @@ SELECT
     c.nota_estrutura,
     c.nota_ambiente,
     c.comentario,
+    c.fk_local,
     c.fk_usuario,
     u.nome AS nome_usuario
 FROM comentario c

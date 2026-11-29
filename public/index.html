@@ -356,7 +356,7 @@
                                 target="">
                                 Ver no mapa
                             </a>
-                            <a class="btn" href="dashboard_pelezao.html">
+                            <a class="btn" href="dashboard_sesc.html">
                                 Ver comentarios
                             </a>
                         </div>
@@ -425,11 +425,12 @@
                 let total_villa = 0;
                 let total_sesc = 0;
 
-                lista.forEach(function (c) {
-                    if (fk_local == 1) { total_pelezao++; }
-                    else if (fk_local == 2) { total_villa++; }
-                    else if (fk_local == 3) { total_sesc++; }
-                });
+                for (let indice = 0; indice < lista.length; indice++) {
+                    let comentario = lista[indice];
+                    if (comentario.fk_local == 1) { total_pelezao++; }
+                    else if (comentario.fk_local == 2) { total_villa++; }
+                    else if (comentario.fk_local == 3) { total_sesc++; }
+                }
 
                 document.getElementById("total_pelezao").textContent = total_pelezao + " avaliações";
                 document.getElementById("total_villa").textContent = total_villa + " avaliações";
